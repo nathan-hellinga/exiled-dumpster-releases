@@ -1,6 +1,6 @@
 # Exiled Dumpster
 
-A Path of Exile 2 price checker that goes through your whole dump tab while you play.
+A Path of Exile 2 price checker that goes through your whole dump tab while you play, and works properly with a controller.
 
 Throw your loot in a stash tab and keep mapping. The app looks up every item on the trade site and sorts the tab into trash, decent, good and amazing. When you get back to it, you already know which few items to keep.
 
@@ -12,9 +12,11 @@ Throw your loot in a stash tab and keep mapping. The app looks up every item on 
 
 ## Why
 
-Most price checkers do one item at a time. You hover, press the key, read the result, and do it again for the next forty items, nearly all of which turn out to be worth nothing. So the tab fills up, and eventually you vendor the lot without looking.
+I made this for two reasons.
 
-This does the checking for you. You only look at what came out on top.
+**The other overlays don't work with a controller.** If you play on a pad, checking a price means putting it down and reaching for the mouse and keyboard. Here the controller does all of it: open the price check, go through the mods, change the search, look at the listings, close it and carry on playing. Mouse and keyboard work too.
+
+**Checking a dump tab by hand is a chore.** Hover, press the key, read the result, then the next one, forty times over, and nearly all of it is worth nothing. So the tab fills up and you end up vendoring the lot without looking. The app does that part for you, and you only look at what came out on top.
 
 ## Checking a single item
 
@@ -22,7 +24,7 @@ Hover an item and press **Alt+D**, or click in **both sticks** on a controller. 
 
 ![The price check: the item's mods on the left, matching listings on the right](images/price-check.png)
 
-You get the price, the mods it searched for and the listings behind it. If you don't agree with the search, switch mods on or off, change the minimums and search again. Everything can be done from the controller, so you don't have to reach for the mouse.
+You get the price, the mods it searched for and the listings behind it. If you don't agree with the search, switch mods on or off, change the minimums and search again. The controller buttons are shown along the bottom.
 
 With nothing under the cursor, the same hotkey opens your dump list.
 
